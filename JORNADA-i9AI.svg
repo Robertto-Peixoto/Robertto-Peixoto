@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1240" height="760" fill="#fafaf7"/>
+  <text x="60" y="58" font-size="30" font-weight="bold" fill="#1c1917">A Jornada i9AI — da ideia ao sistema no ar</text>
+  <text x="60" y="86" font-size="15" fill="#57534e">trio: 🧠 tech lead (chat) · 🎛 orquestrador (você) · 🔧 executor (Claude Code) — a entrega é contínua desde a Fase 4</text>
+
+  <!-- trilho -->
+  <rect x="60" y="150" width="1120" height="14" rx="7" fill="#e7e5e4"/>
+  <rect x="60" y="150" width="1120" height="14" rx="7" fill="url(#g)" opacity="0.9"/>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f97316"/><stop offset="0.18" stop-color="#0ea5e9"/><stop offset="0.38" stop-color="#3730a3"/><stop offset="0.52" stop-color="#059669"/><stop offset="0.72" stop-color="#7c3aed"/><stop offset="0.88" stop-color="#1c1917"/><stop offset="1" stop-color="#ca8a04"/></linearGradient></defs>
+
+  <!-- fases: card = (x, cor, titulo, tempo, l1..l3, ator) -->
+  <!-- F0 -->
+  <g transform="translate(60,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#f97316" stroke-width="5"/>
+    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#f97316" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="15" font-weight="bold" fill="#f97316">F0 · ORIGEM</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">horas–dias</text>
+    <text x="8" y="72" font-size="12" fill="#1c1917">Documento oficial</text>
+    <text x="8" y="89" font-size="12" fill="#1c1917">(lei, decreto, edital)</text>
+    <text x="8" y="106" font-size="12" fill="#1c1917">OU entrevista com</text>
+    <text x="8" y="123" font-size="12" fill="#1c1917">especialista</text>
+    <text x="8" y="140" font-size="12" fill="#1c1917">(12 perguntas)</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#f97316">🎛 você: repórter</text>
+  </g>
+  <!-- F1 -->
+  <g transform="translate(228,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#0ea5e9" stroke-width="5"/>
+    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="15" font-weight="bold" fill="#0ea5e9">F1 · DISCOVERY</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">1–3 sessões</text>
+    <text x="8" y="72" font-size="12" fill="#1c1917">Extração literal</text>
+    <text x="8" y="89" font-size="12" fill="#1c1917">Linguagem ubíqua</text>
+    <text x="8" y="106" font-size="12" fill="#1c1917">Eventos + invariantes</text>
+    <text x="8" y="123" font-size="12" fill="#1c1917">Premissas p/ veto</text>
+    <text x="8" y="140" font-size="12" font-weight="bold" fill="#0ea5e9">→ PRD.md</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#0ea5e9">🧠+🎛 no chat</text>
+  </g>
+  <!-- F2 -->
+  <g transform="translate(396,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#3730a3" stroke-width="5"/>
+    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#3730a3" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="15" font-weight="bold" fill="#3730a3">F2 · DESENHO</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">1–2 sessões</text>
+    <text x="8" y="72" font-size="12" fill="#1c1917">Contextos + schema</text>
+    <text x="8" y="89" font-size="12" fill="#1c1917">Máquinas de estado</text>
+    <text x="8" y="106" font-size="12" fill="#1c1917">Matriz + brief design</text>
+    <text x="8" y="123" font-size="12" font-weight="bold" fill="#3730a3">→ SDD · STD · ADRs</text>
+    <text x="8" y="140" font-size="12" font-weight="bold" fill="#3730a3">→ ROTEIRO</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#3730a3">🧠+🎛 no chat</text>
+  </g>
+  <!-- F3 -->
+  <g transform="translate(564,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#059669" stroke-width="5"/>
+    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#059669" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="15" font-weight="bold" fill="#059669">F3 · ZIP-GÊNESE</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">minutos</text>
+    <text x="8" y="72" font-size="12" fill="#1c1917">Pasta pronta:</text>
+    <text x="8" y="89" font-size="12" fill="#1c1917">docs + leis do trio</text>
+    <text x="8" y="106" font-size="12" fill="#1c1917">Baixar → extrair →</text>
+    <text x="8" y="123" font-size="12" font-weight="bold" fill="#059669">abrir no VS Code</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#059669">🧠 gera · 🎛 abre</text>
+  </g>
+  <!-- F4 -->
+  <g transform="translate(732,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#7c3aed" stroke-width="5"/>
+    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#7c3aed" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="15" font-weight="bold" fill="#7c3aed">F4 · FUNDAÇÃO</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">1 dia</text>
+    <text x="8" y="72" font-size="12" fill="#1c1917">Repo + CI real</text>
+    <text x="8" y="89" font-size="12" fill="#1c1917">Deploy + health/SHA</text>
+    <text x="8" y="106" font-size="12" fill="#1c1917">Branch protection</text>
+    <text x="8" y="123" font-size="12" font-weight="bold" fill="#7c3aed">A esteira ANTES</text>
+    <text x="8" y="140" font-size="12" font-weight="bold" fill="#7c3aed">da 1ª feature</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#7c3aed">🔧 executor</text>
+  </g>
+  <!-- F5 -->
+  <g transform="translate(900,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#1c1917" stroke-width="5"/>
+    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#1c1917" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="15" font-weight="bold" fill="#1c1917">F5 · FATIAS</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">o grosso da obra</text>
+    <text x="8" y="72" font-size="12" fill="#1c1917">bloco → executa →</text>
+    <text x="8" y="89" font-size="12" fill="#1c1917">reporte → valida →</text>
+    <text x="8" y="106" font-size="12" fill="#1c1917">prova tripla → smoke</text>
+    <text x="8" y="123" font-size="12" fill="#1c1917">Lição → regra/ADR</text>
+    <text x="8" y="140" font-size="12" font-weight="bold" fill="#1c1917">valor toda semana</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#1c1917">🧠⇄🎛⇄🔧 o loop</text>
+  </g>
+  <!-- F6+F7 -->
+  <g transform="translate(1068,200)">
+    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#ca8a04" stroke-width="5"/>
+    <rect x="-4" y="0" width="112" height="196" rx="10" fill="#fff" stroke="#ca8a04" stroke-width="2.5"/>
+    <text x="8" y="28" font-size="14" font-weight="bold" fill="#ca8a04">F6 · ENSAIO</text>
+    <text x="8" y="47" font-size="11.5" fill="#78716c">1–2 dias</text>
+    <text x="8" y="70" font-size="11.5" fill="#1c1917">Você percorre</text>
+    <text x="8" y="86" font-size="11.5" fill="#1c1917">tudo do zero</text>
+    <text x="8" y="112" font-size="14" font-weight="bold" fill="#ca8a04">F7 · GO-LIVE</text>
+    <text x="8" y="132" font-size="11.5" fill="#1c1917">e operação</text>
+    <text x="8" y="148" font-size="11.5" fill="#1c1917">contínua</text>
+    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#ca8a04">🎛 protagonista</text>
+  </g>
+
+  <!-- loop da F5 -->
+  <!-- F4 acontece uma vez -->
+  <text x="732" y="428" font-size="12" fill="#7c3aed" font-weight="bold">✓ acontece UMA vez</text>
+  <!-- loop circular contido sob a F5 -->
+  <path d="M 978.5 424.7 A 22 22 0 1 1 960.4 420.5" fill="none" stroke="#1c1917" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="974.1,417.6 961.8,426.8 959.1,414.1" fill="#1c1917"/>
+  <text x="900" y="478" font-size="12.5" fill="#1c1917" font-weight="bold">o loop roda DENTRO da F5:</text>
+  <text x="900" y="494" font-size="12" fill="#57534e">repete a cada fatia, até o produto existir</text>
+
+  <!-- faixa: antigo vs novo -->
+  <g transform="translate(60,510)">
+    <rect x="0" y="0" width="1120" height="196" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+    <text x="26" y="34" font-size="16" font-weight="bold" fill="#3730a3">O QUE MUDOU EM RELAÇÃO AO FLUXO ANTIGO</text>
+    <text x="26" y="66" font-size="13.5" fill="#1c1917">• Antes: telas desenhadas por semanas ANTES do código.  Agora: o visual nasce COM o código, sobre design system — mudar é barato.</text>
+    <text x="26" y="92" font-size="13.5" fill="#1c1917">• Antes: desenvolvimento no fim; entrega era um evento.  Agora: a esteira nasce no dia 1 e cada fatia vai ao ar com prova (SHA).</text>
+    <text x="26" y="118" font-size="13.5" fill="#1c1917">• Antes: requisito em slide e memória.  Agora: requisito rastreável em .md versionado — da norma ao teste, com matriz.</text>
+    <text x="26" y="144" font-size="13.5" fill="#1c1917">• Antes: QA no final.  Agora: RED/GREEN em cada fatia + ensaio geral clicado por você antes do primeiro cliente.</text>
+    <text x="26" y="176" font-size="13.5" font-weight="bold" fill="#3730a3">Você nunca espera ficar pronto — você VÊ ficando pronto. O dia da entrega é o dia menos tenso do projeto.</text>
+  </g>
+</svg>
