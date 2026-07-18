@@ -1,4 +1,4 @@
-# Olá, eu sou o Roberto Peixoto 👋
+# Olá, eu sou o Robertto Peixoto 👋
 
 **AI Product Manager & Orquestrador de Agentes de IA** — transformo dores
 reais de **pessoas, empresas e governos** em produtos de software em
