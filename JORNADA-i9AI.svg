@@ -1,122 +1,271 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" font-family="Arial, Helvetica, sans-serif">
-  <rect width="1240" height="760" fill="#fafaf7"/>
-  <text x="60" y="58" font-size="30" font-weight="bold" fill="#1c1917">A Jornada i9AI — da ideia ao sistema no ar</text>
-  <text x="60" y="86" font-size="15" fill="#57534e">trio: 🧠 tech lead (chat) · 🎛 orquestrador (você) · 🔧 executor (Claude Code) — a entrega é contínua desde a Fase 4</text>
-
-  <!-- trilho -->
-  <rect x="60" y="150" width="1120" height="14" rx="7" fill="#e7e5e4"/>
-  <rect x="60" y="150" width="1120" height="14" rx="7" fill="url(#g)" opacity="0.9"/>
-  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f97316"/><stop offset="0.18" stop-color="#0ea5e9"/><stop offset="0.38" stop-color="#3730a3"/><stop offset="0.52" stop-color="#059669"/><stop offset="0.72" stop-color="#7c3aed"/><stop offset="0.88" stop-color="#1c1917"/><stop offset="1" stop-color="#ca8a04"/></linearGradient></defs>
-
-  <!-- fases: card = (x, cor, titulo, tempo, l1..l3, ator) -->
-  <!-- F0 -->
-  <g transform="translate(60,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#f97316" stroke-width="5"/>
-    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#f97316" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="15" font-weight="bold" fill="#f97316">F0 · ORIGEM</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">horas–dias</text>
-    <text x="8" y="72" font-size="12" fill="#1c1917">Documento oficial</text>
-    <text x="8" y="89" font-size="12" fill="#1c1917">(lei, decreto, edital)</text>
-    <text x="8" y="106" font-size="12" fill="#1c1917">OU entrevista com</text>
-    <text x="8" y="123" font-size="12" fill="#1c1917">especialista</text>
-    <text x="8" y="140" font-size="12" fill="#1c1917">(12 perguntas)</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#f97316">🎛 você: repórter</text>
-  </g>
-  <!-- F1 -->
-  <g transform="translate(228,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#0ea5e9" stroke-width="5"/>
-    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="15" font-weight="bold" fill="#0ea5e9">F1 · DISCOVERY</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">1–3 sessões</text>
-    <text x="8" y="72" font-size="12" fill="#1c1917">Extração literal</text>
-    <text x="8" y="89" font-size="12" fill="#1c1917">Linguagem ubíqua</text>
-    <text x="8" y="106" font-size="12" fill="#1c1917">Eventos + invariantes</text>
-    <text x="8" y="123" font-size="12" fill="#1c1917">Premissas p/ veto</text>
-    <text x="8" y="140" font-size="12" font-weight="bold" fill="#0ea5e9">→ PRD.md</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#0ea5e9">🧠+🎛 no chat</text>
-  </g>
-  <!-- F2 -->
-  <g transform="translate(396,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#3730a3" stroke-width="5"/>
-    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#3730a3" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="15" font-weight="bold" fill="#3730a3">F2 · DESENHO</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">1–2 sessões</text>
-    <text x="8" y="72" font-size="12" fill="#1c1917">Contextos + schema</text>
-    <text x="8" y="89" font-size="12" fill="#1c1917">Máquinas de estado</text>
-    <text x="8" y="106" font-size="12" fill="#1c1917">Matriz + brief design</text>
-    <text x="8" y="123" font-size="12" font-weight="bold" fill="#3730a3">→ SDD · STD · ADRs</text>
-    <text x="8" y="140" font-size="12" font-weight="bold" fill="#3730a3">→ ROTEIRO</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#3730a3">🧠+🎛 no chat</text>
-  </g>
-  <!-- F3 -->
-  <g transform="translate(564,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#059669" stroke-width="5"/>
-    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#059669" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="15" font-weight="bold" fill="#059669">F3 · ZIP-GÊNESE</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">minutos</text>
-    <text x="8" y="72" font-size="12" fill="#1c1917">Pasta pronta:</text>
-    <text x="8" y="89" font-size="12" fill="#1c1917">docs + leis do trio</text>
-    <text x="8" y="106" font-size="12" fill="#1c1917">Baixar → extrair →</text>
-    <text x="8" y="123" font-size="12" font-weight="bold" fill="#059669">abrir no VS Code</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#059669">🧠 gera · 🎛 abre</text>
-  </g>
-  <!-- F4 -->
-  <g transform="translate(732,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#7c3aed" stroke-width="5"/>
-    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#7c3aed" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="15" font-weight="bold" fill="#7c3aed">F4 · FUNDAÇÃO</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">1 dia</text>
-    <text x="8" y="72" font-size="12" fill="#1c1917">Repo + CI real</text>
-    <text x="8" y="89" font-size="12" fill="#1c1917">Deploy + health/SHA</text>
-    <text x="8" y="106" font-size="12" fill="#1c1917">Branch protection</text>
-    <text x="8" y="123" font-size="12" font-weight="bold" fill="#7c3aed">A esteira ANTES</text>
-    <text x="8" y="140" font-size="12" font-weight="bold" fill="#7c3aed">da 1ª feature</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#7c3aed">🔧 executor</text>
-  </g>
-  <!-- F5 -->
-  <g transform="translate(900,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#1c1917" stroke-width="5"/>
-    <rect x="-4" y="0" width="150" height="196" rx="10" fill="#fff" stroke="#1c1917" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="15" font-weight="bold" fill="#1c1917">F5 · FATIAS</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">o grosso da obra</text>
-    <text x="8" y="72" font-size="12" fill="#1c1917">bloco → executa →</text>
-    <text x="8" y="89" font-size="12" fill="#1c1917">reporte → valida →</text>
-    <text x="8" y="106" font-size="12" fill="#1c1917">prova tripla → smoke</text>
-    <text x="8" y="123" font-size="12" fill="#1c1917">Lição → regra/ADR</text>
-    <text x="8" y="140" font-size="12" font-weight="bold" fill="#1c1917">valor toda semana</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#1c1917">🧠⇄🎛⇄🔧 o loop</text>
-  </g>
-  <!-- F6+F7 -->
-  <g transform="translate(1068,200)">
-    <circle cx="0" cy="-43" r="11" fill="#fff" stroke="#ca8a04" stroke-width="5"/>
-    <rect x="-4" y="0" width="112" height="196" rx="10" fill="#fff" stroke="#ca8a04" stroke-width="2.5"/>
-    <text x="8" y="28" font-size="14" font-weight="bold" fill="#ca8a04">F6 · ENSAIO</text>
-    <text x="8" y="47" font-size="11.5" fill="#78716c">1–2 dias</text>
-    <text x="8" y="70" font-size="11.5" fill="#1c1917">Você percorre</text>
-    <text x="8" y="86" font-size="11.5" fill="#1c1917">tudo do zero</text>
-    <text x="8" y="112" font-size="14" font-weight="bold" fill="#ca8a04">F7 · GO-LIVE</text>
-    <text x="8" y="132" font-size="11.5" fill="#1c1917">e operação</text>
-    <text x="8" y="148" font-size="11.5" fill="#1c1917">contínua</text>
-    <text x="8" y="176" font-size="11.5" font-weight="bold" fill="#ca8a04">🎛 protagonista</text>
-  </g>
-
-  <!-- loop da F5 -->
-  <!-- F4 acontece uma vez -->
-  <text x="732" y="428" font-size="12" fill="#7c3aed" font-weight="bold">✓ acontece UMA vez</text>
-  <!-- loop circular contido sob a F5 -->
-  <path d="M 978.5 424.7 A 22 22 0 1 1 960.4 420.5" fill="none" stroke="#1c1917" stroke-width="4" stroke-linecap="round"/>
-  <polygon points="974.1,417.6 961.8,426.8 959.1,414.1" fill="#1c1917"/>
-  <text x="900" y="478" font-size="12.5" fill="#1c1917" font-weight="bold">o loop roda DENTRO da F5:</text>
-  <text x="900" y="494" font-size="12" fill="#57534e">repete a cada fatia, até o produto existir</text>
-
-  <!-- faixa: antigo vs novo -->
-  <g transform="translate(60,510)">
-    <rect x="0" y="0" width="1120" height="196" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
-    <text x="26" y="34" font-size="16" font-weight="bold" fill="#3730a3">O QUE MUDOU EM RELAÇÃO AO FLUXO ANTIGO</text>
-    <text x="26" y="66" font-size="13.5" fill="#1c1917">• Antes: telas desenhadas por semanas ANTES do código.  Agora: o visual nasce COM o código, sobre design system — mudar é barato.</text>
-    <text x="26" y="92" font-size="13.5" fill="#1c1917">• Antes: desenvolvimento no fim; entrega era um evento.  Agora: a esteira nasce no dia 1 e cada fatia vai ao ar com prova (SHA).</text>
-    <text x="26" y="118" font-size="13.5" fill="#1c1917">• Antes: requisito em slide e memória.  Agora: requisito rastreável em .md versionado — da norma ao teste, com matriz.</text>
-    <text x="26" y="144" font-size="13.5" fill="#1c1917">• Antes: QA no final.  Agora: RED/GREEN em cada fatia + ensaio geral clicado por você antes do primeiro cliente.</text>
-    <text x="26" y="176" font-size="13.5" font-weight="bold" fill="#3730a3">Você nunca espera ficar pronto — você VÊ ficando pronto. O dia da entrega é o dia menos tenso do projeto.</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1330" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a29e"/></marker><marker id="arr-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3730a3"/></marker><marker id="arr-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="arr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="arr-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="arr-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1330" rx="0" fill="#fafaf9" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="50" y="52" font-size="26" fill="#1c1917" text-anchor="start" font-weight="bold">A Jornada i9AI — da origem ao sistema no ar, em fatias provadas</text>
+<text x="50" y="78" font-size="14" fill="#57534e" text-anchor="start">Método i9AI · v2.0 (set/2026) · dois agentes com técnica de sobra e um humano no centro que decide, veta e confere</text>
+<rect x="50" y="105" width="1500" height="270" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="70" y="133" font-size="16" fill="#1c1917" text-anchor="start" font-weight="bold">O TRIO — e por que o orquestrador fica no meio</text>
+<text x="1530" y="133" font-size="11" fill="#78716c" text-anchor="end" font-style="italic">tokens: TL = tech lead · VOCÊ = orquestrador · EX = executor</text>
+<rect x="110" y="165" width="380" height="150" rx="12" fill="#ffffff" stroke="#3730a3" stroke-width="1.8" opacity="1"/>
+<rect x="110" y="165" width="380" height="34" rx="12" fill="#3730a3" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="110" y="187" width="380" height="12" rx="0" fill="#3730a3" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="124" y="189" font-size="14" fill="#ffffff" text-anchor="start" font-weight="bold">TECH LEAD</text>
+<circle cx="444" cy="233" r="15" fill="#3730a3"/>
+<path d="M416,279 Q416,253 444,253 Q472,253 472,279 Z" fill="#3730a3" opacity="0.85"/>
+<rect x="460" y="203" width="22" height="16" rx="5" fill="#3730a3"/>
+<path d="M464,219 L462,225 L470,219 Z" fill="#3730a3"/>
+<text x="124" y="217" font-size="11" fill="#78716c" text-anchor="start" font-style="italic">o chat com as instruções</text>
+<text x="124" y="239" font-size="11.5" fill="#1c1917" text-anchor="start">decide arquitetura</text>
+<text x="124" y="256" font-size="11.5" fill="#1c1917" text-anchor="start">escreve o BLOCO</text>
+<text x="124" y="273" font-size="11.5" fill="#1c1917" text-anchor="start">revisa com checklist</text>
+<text x="124" y="290" font-size="11.5" fill="#1c1917" text-anchor="start">aprova migrations · veta</text>
+<rect x="610" y="165" width="380" height="150" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="3.5" opacity="1"/>
+<rect x="604" y="159" width="392" height="162" rx="16" fill="none" stroke="#b45309" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+<rect x="610" y="165" width="380" height="34" rx="12" fill="#b45309" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="610" y="187" width="380" height="12" rx="0" fill="#b45309" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="624" y="189" font-size="14" fill="#ffffff" text-anchor="start" font-weight="bold">ORQUESTRADOR — VOCÊ</text>
+<circle cx="944" cy="233" r="15" fill="#b45309"/>
+<path d="M916,279 Q916,253 944,253 Q972,253 972,279 Z" fill="#b45309" opacity="0.85"/>
+<circle cx="944" cy="233" r="22" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="3 3" opacity="0.7"/>
+<text x="624" y="217" font-size="11" fill="#78716c" text-anchor="start" font-style="italic">humano · arquiteto de soluções com IA · dono</text>
+<text x="624" y="239" font-size="11.5" fill="#1c1917" text-anchor="start">DECIDE produto e prioridade</text>
+<text x="624" y="256" font-size="11.5" fill="#1c1917" text-anchor="start">VETA o que não bate com o mundo</text>
+<text x="624" y="273" font-size="11.5" fill="#1c1917" text-anchor="start">CLICA como usuário: o smoke é seu</text>
+<text x="624" y="290" font-size="11.5" fill="#1c1917" text-anchor="start">é o RELÓGIO do trio</text>
+<rect x="1110" y="165" width="380" height="150" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.8" opacity="1"/>
+<rect x="1110" y="165" width="380" height="34" rx="12" fill="#0f766e" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="1110" y="187" width="380" height="12" rx="0" fill="#0f766e" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="1124" y="189" font-size="14" fill="#ffffff" text-anchor="start" font-weight="bold">EXECUTOR</text>
+<circle cx="1444" cy="233" r="15" fill="#0f766e"/>
+<path d="M1416,279 Q1416,253 1444,253 Q1472,253 1472,279 Z" fill="#0f766e" opacity="0.85"/>
+<rect x="1448" y="205" width="28" height="16" rx="4" fill="#0f766e"/>
+<text x="1462" y="217" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" font-family="monospace">&lt;/&gt;</text>
+<text x="1124" y="217" font-size="11" fill="#78716c" text-anchor="start" font-style="italic">Claude Code no VS Code</text>
+<text x="1124" y="239" font-size="11.5" fill="#1c1917" text-anchor="start">lê as rules antes de tudo</text>
+<text x="1124" y="256" font-size="11.5" fill="#1c1917" text-anchor="start">implementa em fatia vertical</text>
+<text x="1124" y="273" font-size="11.5" fill="#1c1917" text-anchor="start">testa em RED/GREEN e PROVA</text>
+<text x="1124" y="290" font-size="11.5" fill="#1c1917" text-anchor="start">reporta com evidência colada</text>
+<line x1="490" y1="205" x2="610" y2="205" stroke="#3730a3" stroke-width="2.2" marker-end="url(#arr-i)"/>
+<line x1="990" y1="205" x2="1110" y2="205" stroke="#3730a3" stroke-width="2.2" marker-end="url(#arr-i)"/>
+<text x="550.0" y="198" font-size="10.5" fill="#3730a3" text-anchor="middle" font-weight="bold">BLOCO</text>
+<text x="1050.0" y="198" font-size="10.5" fill="#3730a3" text-anchor="middle" font-weight="bold">BLOCO colado</text>
+<line x1="1110" y1="301" x2="990" y2="301" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-t)"/>
+<line x1="610" y1="301" x2="490" y2="301" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-t)"/>
+<text x="1050.0" y="295" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="bold">REPORTE (texto)</text>
+<text x="550.0" y="295" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="bold">REPORTE colado</text>
+<rect x="70" y="333" width="1460" height="30" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5" opacity="1"/>
+<text x="800" y="353" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Nada chega ao executor sem passar pelo orquestrador — e nada volta ao tech lead sem passar por ele. Ele não é mensageiro: é quem decide o que o produto É e quem confere, pela tela, se é.</text>
+<text x="50" y="427" font-size="16" fill="#1c1917" text-anchor="start" font-weight="bold">A JORNADA — oito fases; a quinta é um loop</text>
+<rect x="50" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="2" opacity="1"/>
+<rect x="50" y="447" width="152" height="40" rx="12" fill="#ea580c" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="50" y="475" width="152" height="12" rx="0" fill="#ea580c" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="60" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F0</text>
+<text x="60" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">ORIGEM</text>
+<text x="60" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">horas–dias</text>
+<text x="60" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">Documento oficial</text>
+<text x="60" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">(lei, decreto, edital)</text>
+<text x="60" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">OU entrevista com o</text>
+<text x="60" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">especialista</text>
+<text x="60" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">(12 perguntas)</text>
+<text x="60" y="763" font-size="10.5" fill="#ea580c" text-anchor="start" font-weight="bold">VOCÊ: repórter</text>
+<line x1="202" y1="612.0" x2="213" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<rect x="213" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2" opacity="1"/>
+<rect x="213" y="447" width="152" height="40" rx="12" fill="#0284c7" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="213" y="475" width="152" height="12" rx="0" fill="#0284c7" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="223" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F1</text>
+<text x="223" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">DISCOVERY</text>
+<text x="223" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">1–3 sessões</text>
+<text x="223" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">Extração literal</text>
+<text x="223" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">(artigo/página)</text>
+<text x="223" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">Linguagem ubíqua</text>
+<text x="223" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">Eventos · invariantes</text>
+<text x="223" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">Premissas p/ VETO</text>
+<text x="223" y="603.0" font-size="10.8" fill="#1c1917" text-anchor="start">→ PRD.md</text>
+<text x="223" y="763" font-size="10.5" fill="#0284c7" text-anchor="start" font-weight="bold">TL + VOCÊ, no chat</text>
+<line x1="365" y1="612.0" x2="376" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<rect x="376" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2" opacity="1"/>
+<rect x="376" y="447" width="152" height="40" rx="12" fill="#7c3aed" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="376" y="475" width="152" height="12" rx="0" fill="#7c3aed" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="386" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F2</text>
+<text x="386" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">DESENHO</text>
+<text x="386" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">1–2 sessões</text>
+<text x="386" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">SDD · STD · BRIEF</text>
+<text x="386" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">ADR-0001 (stack)</text>
+<text x="386" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">Máquinas de estado</text>
+<text x="386" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">ROTEIRO (fila de</text>
+<text x="386" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">blocos numerados)</text>
+<text x="386" y="763" font-size="10.5" fill="#7c3aed" text-anchor="start" font-weight="bold">TL desenha · VOCÊ decide</text>
+<line x1="528" y1="612.0" x2="539" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<rect x="539" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2" opacity="1"/>
+<rect x="539" y="447" width="152" height="40" rx="12" fill="#64748b" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="539" y="475" width="152" height="12" rx="0" fill="#64748b" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="549" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F3</text>
+<text x="549" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">ZIP-GÊNESE</text>
+<text x="549" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">minutos</text>
+<text x="549" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">A pasta pronta:</text>
+<text x="549" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">CLAUDE.md + rules</text>
+<text x="549" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">docs/ completos</text>
+<text x="549" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">DEBITOS · PR template</text>
+<text x="549" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">→ extrair → VS Code</text>
+<text x="549" y="763" font-size="10.5" fill="#64748b" text-anchor="start" font-weight="bold">TL gera · VOCÊ abre</text>
+<line x1="691" y1="612.0" x2="702" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<rect x="702" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2" opacity="1"/>
+<rect x="702" y="447" width="152" height="40" rx="12" fill="#059669" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="702" y="475" width="152" height="12" rx="0" fill="#059669" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="712" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F4</text>
+<text x="712" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">FUNDAÇÃO</text>
+<text x="712" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">1 dia · uma vez</text>
+<text x="712" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">Repo + CI real</text>
+<text x="712" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">Deploy com health/SHA</text>
+<text x="712" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">Branch protection</text>
+<text x="712" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">Gates locais</text>
+<text x="712" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">(pré-commit e pré-push)</text>
+<text x="712" y="603.0" font-size="10.8" fill="#1c1917" text-anchor="start">Identidade em PRODUÇÃO</text>
+<text x="712" y="618.2" font-size="10.8" fill="#1c1917" text-anchor="start">Banco: retention, teto</text>
+<text x="712" y="633.4" font-size="10.8" fill="#1c1917" text-anchor="start">de CU, monitor a 30 min</text>
+<text x="712" y="648.6" font-size="10.8" fill="#1c1917" text-anchor="start">Config no arquivo que</text>
+<text x="712" y="663.8" font-size="10.8" fill="#1c1917" text-anchor="start">a plataforma LÊ (sonda)</text>
+<text x="712" y="763" font-size="10.5" fill="#059669" text-anchor="start" font-weight="bold">EX constrói · TL revisa</text>
+<line x1="854" y1="612.0" x2="865" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<rect x="1279" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#ca8a04" stroke-width="2" opacity="1"/>
+<rect x="1279" y="447" width="152" height="40" rx="12" fill="#ca8a04" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="1279" y="475" width="152" height="12" rx="0" fill="#ca8a04" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="1289" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F6</text>
+<text x="1289" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">ENSAIO GERAL</text>
+<text x="1289" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">1–2 dias</text>
+<text x="1289" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">ANTES: norma nova?</text>
+<text x="1289" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">kit auditado? mapa do</text>
+<text x="1289" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">sistema como farol?</text>
+<text x="1289" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">Fluxo do cliente, do</text>
+<text x="1289" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">zero, elenco fictício</text>
+<text x="1289" y="603.0" font-size="10.8" fill="#1c1917" text-anchor="start">+ pegadinhas plantadas</text>
+<text x="1289" y="618.2" font-size="10.8" fill="#1c1917" text-anchor="start">Achados → última onda</text>
+<text x="1289" y="633.4" font-size="10.8" fill="#1c1917" text-anchor="start">"o que um cliente</text>
+<text x="1289" y="648.6" font-size="10.8" fill="#1c1917" text-anchor="start">meu estranharia?"</text>
+<text x="1289" y="763" font-size="10.5" fill="#ca8a04" text-anchor="start" font-weight="bold">VOCÊ no palco</text>
+<line x1="1431" y1="612.0" x2="1442" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<rect x="1442" y="447" width="152" height="330" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="2" opacity="1"/>
+<rect x="1442" y="447" width="152" height="40" rx="12" fill="#15803d" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="1442" y="475" width="152" height="12" rx="0" fill="#15803d" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="1452" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F7</text>
+<text x="1452" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">GO-LIVE · OPERAÇÃO</text>
+<text x="1452" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">contínuo</text>
+<text x="1452" y="527.0" font-size="10.8" fill="#1c1917" text-anchor="start">Bloqueadores zerados</text>
+<text x="1452" y="542.2" font-size="10.8" fill="#1c1917" text-anchor="start">Itens pagos no gatilho</text>
+<text x="1452" y="557.4" font-size="10.8" fill="#1c1917" text-anchor="start">Backup RESTAURADO</text>
+<text x="1452" y="572.6" font-size="10.8" fill="#1c1917" text-anchor="start">Alerta com DONO e</text>
+<text x="1452" y="587.8" font-size="10.8" fill="#1c1917" text-anchor="start">rotina de resposta</text>
+<text x="1452" y="603.0" font-size="10.8" fill="#1c1917" text-anchor="start">Custo: hora acordada</text>
+<text x="1452" y="618.2" font-size="10.8" fill="#1c1917" text-anchor="start">(não usuário)</text>
+<text x="1452" y="633.4" font-size="10.8" fill="#1c1917" text-anchor="start">Novas normas → F1</text>
+<text x="1452" y="648.6" font-size="10.8" fill="#1c1917" text-anchor="start">Features → F5</text>
+<text x="1452" y="763" font-size="10.5" fill="#15803d" text-anchor="start" font-weight="bold">VOCÊ opera · TL vigia</text>
+<rect x="865" y="447" width="403" height="330" rx="12" fill="#eef2ff" stroke="#3730a3" stroke-width="3" opacity="1"/>
+<rect x="865" y="447" width="403" height="40" rx="12" fill="#3730a3" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="865" y="475" width="403" height="12" rx="0" fill="#3730a3" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="875" y="465" font-size="11" fill="#ffffff" text-anchor="start" font-weight="bold">F5</text>
+<text x="875" y="480" font-size="11.5" fill="#ffffff" text-anchor="start" font-weight="bold">FATIAS — o loop que repete até o produto existir</text>
+<text x="875" y="505" font-size="10.5" fill="#78716c" text-anchor="start" font-style="italic">1 volta = 1 pedaço de valor de ponta a ponta</text>
+<circle cx="1066.5" cy="629" r="68" fill="none" stroke="#3730a3" stroke-width="2.5" opacity="0.35"/>
+<path d="M1066.5,561.0 A68,68 0 0 1 1125.4,595.0" fill="none" stroke="#3730a3" stroke-width="2.2"/>
+<polygon points="1108.3,574.6 1098.4,563.7 1093.9,571.5" fill="#3730a3"/>
+<path d="M1125.4,595.0 A68,68 0 0 1 1125.4,663.0" fill="none" stroke="#3730a3" stroke-width="2.2"/>
+<polygon points="1134.5,638.0 1139.0,624.0 1130.0,624.0" fill="#3730a3"/>
+<path d="M1125.4,663.0 A68,68 0 0 1 1066.5,697.0" fill="none" stroke="#3730a3" stroke-width="2.2"/>
+<polygon points="1092.7,692.4 1107.1,689.3 1102.6,681.5" fill="#3730a3"/>
+<path d="M1066.5,697.0 A68,68 0 0 1 1007.6,663.0" fill="none" stroke="#3730a3" stroke-width="2.2"/>
+<polygon points="1024.7,683.4 1034.6,694.3 1039.1,686.5" fill="#3730a3"/>
+<path d="M1007.6,663.0 A68,68 0 0 1 1007.6,595.0" fill="none" stroke="#3730a3" stroke-width="2.2"/>
+<polygon points="998.5,620.0 994.0,634.0 1003.0,634.0" fill="#3730a3"/>
+<path d="M1007.6,595.0 A68,68 0 0 1 1066.5,561.0" fill="none" stroke="#3730a3" stroke-width="2.2"/>
+<polygon points="1040.3,565.6 1025.9,568.7 1030.4,576.5" fill="#3730a3"/>
+<circle cx="1066.5" cy="561.0" r="13" fill="#3730a3"/>
+<text x="1066.5" y="565.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1066.5" y="523.0" font-size="10.5" fill="#3730a3" text-anchor="middle" font-weight="bold">TL · BLOCO</text>
+<text x="1066.5" y="535.0" font-size="8.8" fill="#78716c" text-anchor="middle">contexto · escopo · DoD</text>
+<circle cx="1125.4" cy="595.0" r="13" fill="#0f766e"/>
+<text x="1125.389727457342" y="599.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text x="1147.9063879557373" y="585.0" font-size="10.5" fill="#0f766e" text-anchor="start" font-weight="bold">EX · EXECUÇÃO</text>
+<text x="1147.9063879557373" y="597.0" font-size="8.8" fill="#78716c" text-anchor="start">fatia vertical</text>
+<circle cx="1125.4" cy="663.0" r="13" fill="#b45309"/>
+<text x="1125.389727457342" y="667.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text x="1147.9063879557373" y="679.0" font-size="10.5" fill="#b45309" text-anchor="start" font-weight="bold">VOCÊ · REPORTE</text>
+<text x="1147.9063879557373" y="691.0" font-size="8.8" fill="#78716c" text-anchor="start">colado, nunca link</text>
+<circle cx="1066.5" cy="697.0" r="13" fill="#3730a3"/>
+<text x="1066.5" y="701.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<text x="1066.5" y="729.0" font-size="10.5" fill="#3730a3" text-anchor="middle" font-weight="bold">TL · VALIDAÇÃO</text>
+<text x="1066.5" y="741.0" font-size="8.8" fill="#78716c" text-anchor="middle">checklist · RED/GREEN</text>
+<circle cx="1007.6" cy="663.0" r="13" fill="#b45309"/>
+<text x="1007.6102725426582" y="667.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<text x="985.0936120442627" y="679.0" font-size="10.5" fill="#b45309" text-anchor="end" font-weight="bold">VOCÊ · SMOKE</text>
+<text x="985.0936120442627" y="691.0" font-size="8.8" fill="#78716c" text-anchor="end">na tela, pela interface</text>
+<circle cx="1007.6" cy="595.0" r="13" fill="#3730a3"/>
+<text x="1007.6102725426582" y="599.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+<text x="985.0936120442627" y="570.0" font-size="10.5" fill="#3730a3" text-anchor="end" font-weight="bold">TL · LIÇÃO → regra</text>
+<text x="985.0936120442627" y="582.0" font-size="8.8" fill="#78716c" text-anchor="end">ADR · incidente · rules</text>
+<text x="1066.5" y="625" font-size="11" fill="#3730a3" text-anchor="middle" font-weight="bold">o loop</text>
+<text x="1066.5" y="639" font-size="9" fill="#78716c" text-anchor="middle">volta a volta</text>
+<text x="875" y="763" font-size="10.5" fill="#3730a3" text-anchor="start" font-weight="bold">TL escreve · VOCÊ transporta e clica · EX prova — a cada volta</text>
+<line x1="854" y1="612.0" x2="865" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<line x1="1268" y1="612.0" x2="1279" y2="612.0" stroke="#a8a29e" stroke-width="2" marker-end="url(#arr-g)"/>
+<path d="M1355.0,787 L1355.0,811 L1066.5,811 L1066.5,787" fill="none" stroke="#ca8a04" stroke-width="1.8" marker-end="url(#arr-a)" stroke-dasharray="6 4"/>
+<text x="1210.75" y="825" font-size="10.5" fill="#ca8a04" text-anchor="middle" font-style="italic">achados do ensaio voltam como blocos</text>
+<path d="M1518.0,787 L1518.0,839 L289.0,839 L289.0,787" fill="none" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-v)" stroke-dasharray="6 4"/>
+<text x="903.5" y="853" font-size="10.5" fill="#15803d" text-anchor="middle" font-style="italic">nova norma ou caderno lançado → volta ao discovery: conformidade ANTES de ensaiar ou vender</text>
+<text x="50" y="895" font-size="16" fill="#1c1917" text-anchor="start" font-weight="bold">O QUE CORRE EM PARALELO, SEMPRE — os instrumentos do orquestrador e as leis do trio</text>
+<rect x="50.0" y="911" width="240.0" height="96" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="62.0" y="933" font-size="11.5" fill="#1c1917" text-anchor="start" font-weight="bold">CHECKLIST VIVO</text>
+<text x="62.0" y="953.0" font-size="10.2" fill="#57534e" text-anchor="start">o para-brisa: só o que vem pela frente,</text>
+<text x="62.0" y="967.5" font-size="10.2" fill="#57534e" text-anchor="start">com status (a fazer, em execução,</text>
+<text x="62.0" y="982.0" font-size="10.2" fill="#57534e" text-anchor="start">parada, fechado); refeito a cada reporte</text>
+<rect x="302.0" y="911" width="240.0" height="96" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="314.0" y="933" font-size="11.5" fill="#1c1917" text-anchor="start" font-weight="bold">MAPA DO SISTEMA</text>
+<text x="314.0" y="953.0" font-size="10.2" fill="#57534e" text-anchor="start">papéis × telas × norma, e os fluxos</text>
+<text x="314.0" y="967.5" font-size="10.2" fill="#57534e" text-anchor="start">desenhados — o farol do ensaio: se a</text>
+<text x="314.0" y="982.0" font-size="10.2" fill="#57534e" text-anchor="start">tela diverge do mapa, é achado</text>
+<rect x="554.0" y="911" width="240.0" height="96" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="566.0" y="933" font-size="11.5" fill="#1c1917" text-anchor="start" font-weight="bold">PASSAGEM DE BASTÃO</text>
+<text x="566.0" y="953.0" font-size="10.2" fill="#57534e" text-anchor="start">retrato vivo a cada marco; estouro de</text>
+<text x="566.0" y="967.5" font-size="10.2" fill="#57534e" text-anchor="start">contexto é certeza, não risco —</text>
+<text x="566.0" y="982.0" font-size="10.2" fill="#57534e" text-anchor="start">escreva com calma, não no susto</text>
+<rect x="806.0" y="911" width="240.0" height="96" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="818.0" y="933" font-size="11.5" fill="#1c1917" text-anchor="start" font-weight="bold">DEBITOS.md</text>
+<text x="818.0" y="953.0" font-size="10.2" fill="#57534e" text-anchor="start">dívida consciente com critério e</text>
+<text x="818.0" y="967.5" font-size="10.2" fill="#57534e" text-anchor="start">gatilho; proibido // TODO; dívida</text>
+<text x="818.0" y="982.0" font-size="10.2" fill="#57534e" text-anchor="start">com risco AVALIADO, não presumido</text>
+<rect x="1058.0" y="911" width="240.0" height="96" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="1070.0" y="933" font-size="11.5" fill="#1c1917" text-anchor="start" font-weight="bold">GATES: local + CI</text>
+<text x="1070.0" y="953.0" font-size="10.2" fill="#57534e" text-anchor="start">pré-commit &lt; 60s · pré-push · CI com</text>
+<text x="1070.0" y="967.5" font-size="10.2" fill="#57534e" text-anchor="start">banco real. Gate se prova FALHANDO</text>
+<text x="1070.0" y="982.0" font-size="10.2" fill="#57534e" text-anchor="start">antes de valer — e o gates.md se valida</text>
+<rect x="1310.0" y="911" width="240.0" height="96" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5" opacity="1"/>
+<text x="1322.0" y="933" font-size="11.5" fill="#1c1917" text-anchor="start" font-weight="bold">INCIDENTE → REGRA</text>
+<text x="1322.0" y="953.0" font-size="10.2" fill="#57534e" text-anchor="start">near-miss é incidente; causa-raiz da</text>
+<text x="1322.0" y="967.5" font-size="10.2" fill="#57534e" text-anchor="start">CLASSE; toda regra nova cita a</text>
+<text x="1322.0" y="982.0" font-size="10.2" fill="#57534e" text-anchor="start">origem — regra com origem se defende</text>
+<rect x="50" y="1027" width="1500" height="279" rx="14" fill="#1c1917" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="70" y="1055" font-size="14" fill="#fafaf9" text-anchor="start" font-weight="bold">O QUE ESTA JORNADA APRENDEU EM PRODUÇÃO — as leis que não estavam escritas até doerem</text>
+<text x="70.0" y="1079" font-size="12" fill="#fbbf24" text-anchor="start" font-weight="bold">Declaração não é execução.</text>
+<text x="70.0" y="1096" font-size="10.2" fill="#d6d3d1" text-anchor="start">Um gate escrito e nunca ligado à esteira, um documento que cita um passo inexistente,</text>
+<text x="70.0" y="1110" font-size="10.2" fill="#d6d3d1" text-anchor="start">uma configuração no arquivo que a plataforma ignora — em todos, o sistema acredita na</text>
+<text x="70.0" y="1124" font-size="10.2" fill="#d6d3d1" text-anchor="start">própria declaração. Só a SAÍDA conta: exija a linha do log, não a afirmação.</text>
+<text x="562.0" y="1079" font-size="12" fill="#fbbf24" text-anchor="start" font-weight="bold">Todo verificador tem TRÊS estados.</text>
+<text x="562.0" y="1096" font-size="10.2" fill="#d6d3d1" text-anchor="start">Passou · reprovou · NÃO CONSEGUI VERIFICAR — e o terceiro nunca é verde. Verificador</text>
+<text x="562.0" y="1110" font-size="10.2" fill="#d6d3d1" text-anchor="start">que trata timeout, ferramenta ausente ou lista vazia como sucesso é fail-open com</text>
+<text x="562.0" y="1124" font-size="10.2" fill="#d6d3d1" text-anchor="start">aparência de proteção.</text>
+<text x="1054.0" y="1079" font-size="12" fill="#fbbf24" text-anchor="start" font-weight="bold">Alerta legítimo nunca se pausa.</text>
+<text x="1054.0" y="1096" font-size="10.2" fill="#d6d3d1" text-anchor="start">Pausar o monitor remove o sintoma e preserva a doença. Alerta vermelho persistente é</text>
+<text x="1054.0" y="1110" font-size="10.2" fill="#d6d3d1" text-anchor="start">bug aberto; alerta sem dono nomeado é ruído programado. Corrige-se o defeito, não o</text>
+<text x="1054.0" y="1124" font-size="10.2" fill="#d6d3d1" text-anchor="start">alarme.</text>
+<text x="70.0" y="1183" font-size="12" fill="#fbbf24" text-anchor="start" font-weight="bold">Restaurado ≠ resolvido.</text>
+<text x="70.0" y="1200" font-size="10.2" fill="#d6d3d1" text-anchor="start">Voltar a funcionar não é ter resolvido: a sustentação se prova em checagens espaçadas</text>
+<text x="70.0" y="1214" font-size="10.2" fill="#d6d3d1" text-anchor="start">e REPORTADAS. E execução manual prova a rota, o segredo e a gravação — nunca o</text>
+<text x="70.0" y="1228" font-size="10.2" fill="#d6d3d1" text-anchor="start">relógio do agendador.</text>
+<text x="562.0" y="1183" font-size="12" fill="#fbbf24" text-anchor="start" font-weight="bold">Precedente na memória engana os três.</text>
+<text x="562.0" y="1200" font-size="10.2" fill="#d6d3d1" text-anchor="start">Orquestrador, tech lead e executor: todos reconhecem padrão onde não há, porque um</text>
+<text x="562.0" y="1214" font-size="10.2" fill="#d6d3d1" text-anchor="start">caso parecido aconteceu antes. Quem sugere a hipótese não importa — o check barato de</text>
+<text x="562.0" y="1228" font-size="10.2" fill="#d6d3d1" text-anchor="start">dois segundos decide.</text>
+<text x="1054.0" y="1183" font-size="12" fill="#fbbf24" text-anchor="start" font-weight="bold">Auditoria de custo é auditoria de confiabilidade.</text>
+<text x="1054.0" y="1200" font-size="10.2" fill="#d6d3d1" text-anchor="start">Perguntar "por que está caro?" revela o que mantém o sistema acordado sem necessidade</text>
+<text x="1054.0" y="1214" font-size="10.2" fill="#d6d3d1" text-anchor="start">— e, no caminho, costuma revelar defeitos silenciosos que nenhum teste via.</text>
 </svg>
