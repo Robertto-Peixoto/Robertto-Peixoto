@@ -16,7 +16,7 @@ Na fábrica, cada papel tem dono: o tech lead planeja, os executores constroem e
 
 É esse o sistema que ensino na mentoria da I9AI, com escola própria, apostilas em HTML e formação de formadores. Quem entra aprende a operar a fábrica e sai capaz de formar outras pessoas nela.
 
-![A jornada da Fábrica de Software I9AI — do pedido ao sistema no ar](./JORNADA-i9AI.svg)
+![A jornada da Fábrica de Software I9AI — do pedido ao sistema no ar](./JORNADA-FABRICA-i9AI.svg)
 
 ## Stack que domino
 Python · SQL · APIs · Git · TypeScript · PostgreSQL · análise de dados e estatística
