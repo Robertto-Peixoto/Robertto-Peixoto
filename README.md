@@ -9,10 +9,14 @@ Com 20+ anos de experiência, falo as duas línguas: a de quem opera de verdade 
 - Análise de dados e estatística aplicada à decisão. Sou matemático.
 - Formação e implantação de IA com governança, pela I9AI.
 
-## O Método I9AI — da ideia ao sistema no ar
-Todo produto que construo nasce da mesma jornada: o entendimento vira documento, o documento vira pasta, a pasta vira sistema — e a entrega é contínua e provada desde a primeira semana.
+## A Fábrica de Software I9AI — do pedido ao sistema no ar
+O Método I9AI virou fábrica. O humano comanda o laço, os agentes produzem dentro dele, e toda entrega passa por cinco estações: planejar, montar a linha, construir, revisar e operar.
 
-![A Jornada i9AI — da ideia ao sistema no ar](./JORNADA-i9AI.svg)
+Na fábrica, cada papel tem dono: o tech lead planeja, os executores constroem em fatias finas, o verificador revisa cada entrega, o juiz dá a nota contra a especificação, e o orquestrador, humano, decide, veta e prova na tela. Pronto tem definição: PR mergeado, CI verde, deploy verde, produção conferida e smoke do orquestrador.
+
+É esse o sistema que ensino na mentoria da I9AI, com escola própria, apostilas em HTML e formação de formadores. Quem entra aprende a operar a fábrica e sai capaz de formar outras pessoas nela.
+
+![A jornada da Fábrica de Software I9AI — do pedido ao sistema no ar](./JORNADA-i9AI.svg)
 
 ## Stack que domino
 Python · SQL · APIs · Git · TypeScript · PostgreSQL · análise de dados e estatística
